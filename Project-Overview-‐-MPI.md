@@ -34,5 +34,5 @@ Application Code will be located in a subdirectory at: https://github.com/cu-ece
 
 ### Schedule Page 
 
-
+Link to Schedule here: https://github.com/users/widi9545/projects/1/views/1?groupedBy%5BcolumnId%5D=199527338
 
