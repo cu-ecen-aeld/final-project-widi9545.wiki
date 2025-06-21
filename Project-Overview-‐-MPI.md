@@ -36,3 +36,7 @@ Application Code will be located in a subdirectory at: https://github.com/cu-ece
 
 Link to Schedule here: https://github.com/users/widi9545/projects/1/views/1?groupedBy%5BcolumnId%5D=199527338
 
+### Sprint 1 update
+
+Acquired Raspberry PI and flashed Raspberry with simple Buildroot installation. Originally intended to flash it with an Ubuntu install, but after seeing a tutorial on installing custom images, decided to go with that. Overall was not that much more difficult, though it did take about an afternoons/early evenings amount of work. Next step though is actually getting my previous buildroot installations from course 2 working on the raspberry PI - that I see being much more difficult 
+
