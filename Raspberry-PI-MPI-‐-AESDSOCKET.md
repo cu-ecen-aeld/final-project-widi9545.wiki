@@ -25,3 +25,7 @@ This is an overview of the Raspberry PI - MPI/AESDSOCKET Final Project
 * On that note, I see why it is not really used in an embedded context or for OS features
 * Getting to work with the Raspberry Pi was awesome
 * Understanding of Buildroot greatly deepened 
+
+### LINK TO VIDEO
+
+https://www.youtube.com/watch?v=YwhafhDlnzk
